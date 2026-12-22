@@ -21,6 +21,8 @@ project directory. Public source links use verified current repositories,
 including projects still under `mbianchidev`. Some organization-profile links
 describe planned transfers and must not be copied without checking them.
 Update the company directory on `synctune.it` when changing branch entries.
+Reference material and talk code live in `mbianchiutils`, `mbianchidemos` and
+`pull-request-wars-fluxcd`. Group demos in one card instead of listing each one.
 
 When a project has a working live app, demo or website, link it first and the
 source second, inside a `<div class="card-links">`. Mark archived repositories
